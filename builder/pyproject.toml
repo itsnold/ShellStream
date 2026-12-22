@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shellstream-builder"
+version = "2.0.0"
+description = "Builder, CLI and local web UI for the ShellStream staged shellcode loader"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+shellstream = "shellstream.cli:main"
+
+[tool.setuptools]
+packages = ["shellstream"]

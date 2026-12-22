@@ -1,0 +1,26 @@
+# Build outputs
+dist/
+build/
+generated/
+*.exe
+*.obj
+*.o
+*.pdb
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Local web builds
+shellstream-web-builds/
+builder/builds/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
